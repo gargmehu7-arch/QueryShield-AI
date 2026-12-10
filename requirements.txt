@@ -1,0 +1,5 @@
+google-genai
+sqlparse
+pandas
+python-dotenv
+streamlit
